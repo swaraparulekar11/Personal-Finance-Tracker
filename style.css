@@ -1,137 +1,237 @@
-*{
-    padding:0;
-    margin:0;
-    box-sizing:border-box;
-    font-family:'Times New Roman', Times, serif; 
-    color:white;
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
 }
 
-body{
-background: linear-gradient(to right,rgb(228, 74, 228) ,rgb(237, 60, 60));
+body {
+    background: #F8FAFC
 }
-h1{
-    text-align:center;
-    margin-bottom:30px;
-    font-size:42px;
-    background:linear-gradient(to right,rgb(231, 59, 59),rgb(124, 124, 238));
+
+h1 {
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 30px;
+    color: white;
+    background: linear-gradient(90deg, #4F46E5, #7C3AED);
 }
-.summary{
-    display:flex;
-    justify-content:center;
+
+.summary {
+    display: flex;
+    justify-content: center;
     gap: 25px;
-    margin-bottom:35px;
-    flex-wrap:wrap;
-}
-.card{
-    background:linear-gradient(to right,rgb(99, 99, 244),rgb(236, 93, 93));
-    width:250px;
-    padding:25px;
-    border-radius:15px;
-    text-align:center;
-     box-shadow:0 8px 20px rgba(0,0,0,0.25);
-    transition:0.3s;
-}
-.card h3{
-    color:black;
-    margin-bottom:10px;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
 }
 
-.card:hover{
-    transform:translateY(-5px);
+.card {
+    background: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    transition: 0.3s;
 }
-.card p{
-    font-size:32px;
-    color:white;
-    font-weight:bold;
+
+.card h3 {
+    color: black;
+    margin-bottom: 10px;
 }
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card p {
+    font-size: 32px;
+    color: #2563EB;
+    font-weight: bold;
+}
+
 .analytics,
 .add-transaction,
-.history{
-    background:linear-gradient(to right,rgb(237, 92, 92),rgb(229, 102, 229));
-    width:90%;
-    margin:25px auto;
-    padding:30px;
-    border-radius:15px;
-    box-shadow:0 8px 20px rgba(0,0,0,0.25);
-    transition:0.3s;
-    font-size:20px;
-     color:#3d0f0f;
+.history {
+    background: white;
+    width: 90%;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    transition: 0.3s;
+    font-size: 20px;
+    color: #3d0f0f;
 }
+
 .analytics h2,
 .add-transaction h2,
-.history h2{
-    margin-bottom:30px;
-    color:white;
-    font-size:32px;
+.history h2 {
+    margin-bottom: 30px;
+    color: #1E293B;
+    font-size: 32px;
 }
+
 .analytics:hover,
 .add-transaction:hover,
-.history:hover{
-    transform:translateY(-5px);
+.history:hover {
+    transform: translateY(-5px);
 }
-#transactions{
-     display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:20px;
+
+#transactions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
 }
-#transactions label{
-    color:white;
-    margin-bottom:6px;
-    font-weight:bold;
+
+#transactions label {
+    color: #334155;
+    margin-bottom: 6px;
+    font-weight: bold;
 }
+
 #transactions input,
-#transactions select{
-    width:100%;
-    padding:10px;
-    border:1px solid;
-    border-radius:8px;
-    font-size:15px;
-    color:#333;
+#transactions select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #333;
 }
-#transactions select{
-    color:#333;
+
+#transactions select {
+    color: #333;
 }
-#transactions option{
-    color:#333;
-    background:white;
+
+#transactions option {
+    color: #333;
+    background: white;
 }
-#transactions button{
-    grid-column:span 2;
-    padding:14px;
-    background:#4CAF50;
-    color:white;
-    border:none;
-    border-radius:8px;
-    font-size:18px;
-    cursor:pointer;
-    transition:0.3s;
+
+#transactions button {
+    grid-column: span 2;
+    padding: 14px;
+    background: #4F46E5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
 }
-#transactions button:hover{
-    background:#2e7d32;
+
+#transactions button:hover {
+    background: #4338CA;
 }
-#expenseChart{
-    width:100%;
-    max-width:500px;
-    margin:20px auto;
-    display:block;
+
+#expenseChart {
+    width: 100%;
+    max-width: 500px;
+    margin: 20px auto;
+    display: block;
 }
-#transaction-list{
-    margin-top:15px;
+
+#transaction-list {
+    margin-top: 15px;
 }
-#transaction-list li{
-    display:grid;
-    grid-template-columns:2fr 1fr 1fr 1fr 1fr;
-    gap:20px;
-    align-items:center;
-    padding:15px;
-    margin-bottom:12px;
-    background:rgba(255,255,255,0.15);
-    border-radius:8px;
+
+#transaction-list li {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 12px;
+    background: #F1F5F9;
+    border-radius: 8px;
+    color: #1E293B;
 }
-footer{
-    text-align:center;
-    color:white;
-    margin-top:30px;
-    font-size:18px;
-    background-color:navy;
+
+footer {
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+    font-size: 18px;
+    background-color: navy;
+}
+
+@media(max-width:768px) {
+
+    h1 {
+        font-size: 34px;
+    }
+
+    .summary {
+        gap: 18px;
+    }
+
+    .card {
+        width: 220px;
+    }
+
+    .analytics,
+    .add-transaction,
+    .history {
+        width: 95%;
+        padding: 25px;
+    }
+
+    #transactions {
+        grid-template-columns: 1fr;
+    }
+
+    #transactions button {
+        grid-column: span 1;
+    }
+
+    #transaction-list li {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+}
+
+@media(max-width:480px) {
+
+    h1 {
+        font-size: 26px;
+        padding: 15px;
+    }
+
+    .summary {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .analytics,
+    .add-transaction,
+    .history {
+        width: 95%;
+        padding: 18px;
+    }
+
+    .analytics h2,
+    .add-transaction h2,
+    .history h2 {
+        font-size: 24px;
+    }
+
+    #expenseChart {
+        max-width: 280px;
+    }
+
+    #transaction-list li {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    footer {
+        font-size: 14px;
+    }
 }
